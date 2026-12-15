@@ -1,7 +1,7 @@
 ### Hi there, I'm Oscar Barrios! 👋
 
 [![Linkedin Badge](https://img.shields.io/badge/linkedin-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/oscarbarrios)
-[![Website Badge](https://img.shields.io/badge/oscarbarrios.tech-%230077B5.svg?&style=for-the-badge)](https://oscarbarrios.tech)
+[![Website Badge](https://img.shields.io/badge/oscarbarrios.tech-%230077B5.svg?&style=for-the-badge)](https://oscarbarrios.tech/?utm_source=github&utm_medium=profile)
 
 I'm a **Platform & Infrastructure Engineer** and **QE Architect** with 20+ years of software engineering experience. I bridge the gap between core infrastructure, continuous integration, full-stack observability, and enterprise-grade test automation.
 
@@ -30,4 +30,4 @@ A strong advocate for open-source, I was a long-time technical advisor for the [
 
 ---
 
-📫 **Connect with me**: Learn more about my projects and articles at [oscarbarrios.tech](https://oscarbarrios.tech) or reach out via [LinkedIn](https://linkedin.com/in/oscarbarrios).
+📫 **Connect with me**: Learn more about my projects and articles at [oscarbarrios.tech](https://oscarbarrios.tech/?utm_source=github&utm_medium=profile) or reach out via [LinkedIn](https://linkedin.com/in/oscarbarrios).
