@@ -3,7 +3,7 @@
 [![Linkedin Badge](https://img.shields.io/badge/linkedin-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/oscarbarrios)
 [![Website Badge](https://img.shields.io/badge/oscarbarrios.tech-%230077B5.svg?&style=for-the-badge)](https://oscarbarrios.tech/?utm_source=github&utm_medium=profile)
 
-I'm a **Platform & Infrastructure Engineer** and **QE Architect** with 20+ years of software engineering experience. I bridge the gap between core infrastructure, continuous integration, full-stack observability, and enterprise-grade test automation.
+I'm a **QE Architect** with 20+ years of software engineering experience. I bridge the gap between core infrastructure, continuous integration, full-stack observability, and enterprise-grade test automation.
 
 Throughout my career, I've designed scalable platform solutions, high-performance test frameworks, and TestOps strategies across global organizations like **SUSE**, **King (Activision Blizzard)**, **Telefónica Digital**, **Bull (Atos)**, and **INRIA**.
 
